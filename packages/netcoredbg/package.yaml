@@ -15,9 +15,9 @@ source:
   # renovate:versioning=loose
   id: pkg:github/Samsung/netcoredbg@3.2.0-1092
   asset:
-    - target: [darwin_arm64, darwin_x64]
-      file: netcoredbg-osx-amd64.tar.gz:libexec/
-      bin: exec:libexec/netcoredbg/netcoredbg
+    - target: darwin_arm64
+      file: netcoredbg-osx-arm64.zip
+      bin: netcoredbg/netcoredbg
     - target: linux_arm64_gnu
       file: netcoredbg-linux-arm64.tar.gz:libexec/
       bin: exec:libexec/netcoredbg/netcoredbg
