@@ -14,7 +14,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:golang/go.uber.org/nilaway@v0.0.0-20261124161746-91ad9bf5d8e6#cmd/nilaway
+  id: pkg:golang/go.uber.org/nilaway@v0.0.0-20261130180843-dae38444ff72#cmd/nilaway
 
 bin:
   nilaway: golang:nilaway
