@@ -1,6 +1,6 @@
 ---
 name: deja-vu
-description: Shared local memory, session history search, cross-agent handoff, and code recovery across 46 coding agents.
+description: Shared local memory, session history search, cross-agent handoff, and code recovery across 53 coding agents.
 homepage: https://github.com/vshulcz/deja-vu
 licenses:
   - MIT
@@ -8,7 +8,7 @@ languages: []
 categories: []
 
 source:
-  id: pkg:github/vshulcz/deja-vu@v0.24.2
+  id: pkg:github/vshulcz/deja-vu@v0.25.3
   asset:
     - target: darwin_arm64
       file: deja-vu_{{ version | strip_prefix "v" }}_darwin_arm64.tar.gz
