@@ -10,7 +10,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:gem/sorbet@0.6.13739
+  id: pkg:gem/sorbet@0.6.13741
   supported_platforms:
     - unix
 
