@@ -11,7 +11,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:pypi/ty@1.1.0
+  id: pkg:pypi/ty@1.2.0
 
 bin:
   ty: pypi:ty
