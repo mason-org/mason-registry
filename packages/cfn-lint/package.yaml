@@ -14,7 +14,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/cfn-lint@1.62.0
+  id: pkg:pypi/cfn-lint@1.63.0
 
 bin:
   cfn-lint: pypi:cfn-lint
