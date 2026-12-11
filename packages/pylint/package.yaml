@@ -10,7 +10,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/pylint@4.1.5
+  id: pkg:pypi/pylint@4.2.0
 
 bin:
   pylint: pypi:pylint
