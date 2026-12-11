@@ -24,7 +24,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:pypi/djlint@1.54.2
+  id: pkg:pypi/djlint@1.54.8
 
 bin:
   djlint: pypi:djlint
