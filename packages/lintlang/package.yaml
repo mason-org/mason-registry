@@ -1,0 +1,18 @@
+---
+name: lintlang
+description: Static linter for AI agent configs, tool descriptions, and system prompts with zero-LLM CI gating.
+homepage: https://lintlang.ai/
+licenses:
+  - Apache-2.0
+languages:
+  - Markdown
+  - YAML
+  - JSON
+categories:
+  - Linter
+
+source:
+  id: pkg:pypi/lintlang@0.9.0
+
+bin:
+  lintlang: pypi:lintlang
