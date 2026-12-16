@@ -10,7 +10,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/pymarkdownlnt@0.9.42
+  id: pkg:pypi/pymarkdownlnt@0.9.43
 
 bin:
   pymarkdownlnt: pypi:pymarkdownlnt
