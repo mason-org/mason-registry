@@ -10,7 +10,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:github/Azure/bicep@v0.49.2
+  id: pkg:github/Azure/bicep@v0.50.24
   asset:
     file: vscode-bicep.vsix
 
