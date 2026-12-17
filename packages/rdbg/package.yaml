@@ -10,7 +10,7 @@ categories:
   - DAP
 
 source:
-  id: pkg:gem/debug@1.11.2
+  id: pkg:gem/debug@1.12.0
 
 bin:
   rdbg: gem:rdbg
