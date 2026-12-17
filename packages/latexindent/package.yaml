@@ -18,6 +18,8 @@ source:
       file: latexindent-macos
     - target: linux_x64_gnu
       file: latexindent-linux
+    - target: linux_arm64_gnu
+      file: latexindent-linux-arm64
     - target: win_x64
       file: latexindent.exe
 
