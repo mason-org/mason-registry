@@ -1,0 +1,32 @@
+---
+name: vestige-mcp
+description: |
+  Vestige is a local Rust causal proof engine, pre-execution safety kernel, and
+  cross-session MCP server for AI coding agents backed by a signed BLAKE3 log.
+homepage: https://samvallad33.github.io/vestige/
+licenses:
+  - AGPL-3.0-only
+languages:
+  - Rust
+categories:
+  - Linter
+
+source:
+  id: pkg:github/samvallad33/vestige@v7.2.1
+  asset:
+    - target: darwin_arm64
+      file: vestige-mcp-aarch64-apple-darwin.tar.gz
+    - target: darwin_x64
+      file: vestige-mcp-x86_64-apple-darwin.tar.gz
+    - target: linux_arm64_gnu
+      file: vestige-mcp-aarch64-unknown-linux-gnu.tar.gz
+    - target: linux_x64_gnu
+      file: vestige-mcp-x86_64-unknown-linux-gnu.tar.gz
+    - target: win_x64
+      file: vestige-mcp-x86_64-pc-windows-msvc.zip
+      ext: .exe
+
+bin:
+  vestige: vestige{{source.asset.ext}}
+  vestige-mcp: vestige-mcp{{source.asset.ext}}
+  vestige-hook: vestige-hook{{source.asset.ext}}
