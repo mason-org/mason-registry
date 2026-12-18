@@ -10,7 +10,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:npm/%40rokucommunity/bslint@0.8.49
+  id: pkg:npm/%40rokucommunity/bslint@0.8.50
 
 bin:
   bslint: npm:bslint
