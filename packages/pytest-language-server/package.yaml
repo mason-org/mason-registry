@@ -10,7 +10,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:pypi/pytest-language-server@0.26.1
+  id: pkg:pypi/pytest-language-server@0.26.2
 
 bin:
   pytest-language-server: pypi:pytest-language-server
