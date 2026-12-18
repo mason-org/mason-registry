@@ -10,7 +10,7 @@ categories:
   - Formatter
 
 source:
-  id: pkg:nuget/csharpier@1.2.6
+  id: pkg:nuget/csharpier@1.4.3
 
 bin:
   csharpier: nuget:csharpier
