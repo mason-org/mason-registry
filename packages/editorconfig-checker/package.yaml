@@ -9,7 +9,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:github/editorconfig-checker/editorconfig-checker@v4.0.2
+  id: pkg:github/editorconfig-checker/editorconfig-checker@v4.1.0
   asset:
     - target: [darwin_x64, darwin_arm64]
       file: editorconfig-checker-darwin-all.tar.gz
