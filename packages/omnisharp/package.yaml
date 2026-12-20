@@ -16,22 +16,28 @@ source:
   asset:
     - target: darwin_x64
       file: omnisharp-osx-x64.zip
+      bin: OmniSharp
     - target: darwin_arm64
       file: omnisharp-osx-arm64.zip
+      bin: OmniSharp
     - target: linux_x64
       file: omnisharp-linux-x64.tar.gz
+      bin: OmniSharp
     - target: linux_arm64
       file: omnisharp-linux-arm64.tar.gz
+      bin: OmniSharp
     - target: win_x64
       file: omnisharp-win-x64.zip
+      bin: OmniSharp.exe
     - target: win_arm64
-      file: omnisharp-win-arm64.zip 
+      file: omnisharp-win-arm64.zip
+      bin: OmniSharp.exe 
 
 schemas:
   lsp: vscode:https://raw.githubusercontent.com/OmniSharp/omnisharp-vscode/master/package.json
 
 bin:
-  OmniSharp: dotnet:OmniSharp.dll
+  OmniSharp: "{{source.asset.bin}}"
 
 neovim:
   lspconfig: omnisharp
