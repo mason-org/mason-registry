@@ -10,7 +10,7 @@ categories:
   - DAP
 
 source:
-  id: pkg:pypi/debugpy@1.8.22
+  id: pkg:pypi/debugpy@1.8.23
 
 bin:
   debugpy: pyvenv:debugpy
