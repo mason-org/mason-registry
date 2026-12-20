@@ -12,7 +12,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/lintlang@0.9.0
+  id: pkg:pypi/lintlang@0.10.0
 
 bin:
   lintlang: pypi:lintlang
