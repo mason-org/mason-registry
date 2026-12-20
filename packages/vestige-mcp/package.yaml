@@ -12,7 +12,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:github/samvallad33/vestige@v7.2.1
+  id: pkg:github/samvallad33/vestige@v7.2.2
   asset:
     - target: darwin_arm64
       file: vestige-mcp-aarch64-apple-darwin.tar.gz
