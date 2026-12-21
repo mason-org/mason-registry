@@ -13,7 +13,7 @@ categories:
 
 source:
   # renovate:versioning=loose
-  id: pkg:github/chipsalliance/verible@v0.0-4306-g230db676
+  id: pkg:github/chipsalliance/verible@v0.0-4318-g18044dc8
   asset:
     - target: linux_x64
       file: verible-{{version}}-linux-static-x86_64.tar.gz

@@ -14,7 +14,7 @@ categories:
   - DAP
 
 source:
-  id: pkg:nuget/SharpDbg.Cli@0.1.13
+  id: pkg:nuget/SharpDbg.Cli@0.1.22
 
 bin:
   sharpdbg: nuget:sharpdbg
