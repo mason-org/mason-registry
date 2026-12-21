@@ -26,6 +26,12 @@ source:
     - target: linux_x64_gnu
       file: clice-{{ version | strip_prefix "v" }}.x86_64-unknown-linux-gnu.tar.gz
       bin: clice/bin/clice
+    - target: linux_arm64
+      file: clice-{{ version | strip_prefix "v" }}.aarch64-unknown-linux-musl.tar.gz
+      bin: clice/bin/clice
+    - target: linux_x64
+      file: clice-{{ version | strip_prefix "v" }}.x86_64-unknown-linux-musl.tar.gz
+      bin: clice/bin/clice
     - target: win_arm64
       file: clice-{{ version | strip_prefix "v" }}.aarch64-w64-mingw32.zip
       bin: clice/bin/clice.exe
