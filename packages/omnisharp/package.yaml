@@ -1,8 +1,7 @@
 ---
 name: omnisharp
 description: |
-  OmniSharp language server based on Roslyn workspaces. This version of OmniSharp requires the .NET 10 runtime to be
-  installed.
+  OmniSharp language server based on Roslyn workspaces. Requires a compatible .NET runtime to be installed.
 homepage: https://github.com/OmniSharp/omnisharp-roslyn
 licenses:
   - MIT
