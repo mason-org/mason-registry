@@ -23,7 +23,7 @@ categories:
   - Formatter
 
 source:
-  id: pkg:npm/oxfmt@0.83.0
+  id: pkg:npm/oxfmt@0.84.0
 
 bin:
   oxfmt: npm:oxfmt
