@@ -18,7 +18,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/djlint@1.54.12
+  id: pkg:pypi/djlint@1.54.13
 
 bin:
   djlint: pypi:djlint
