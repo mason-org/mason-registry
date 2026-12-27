@@ -9,7 +9,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:pypi/autotools-language-server@0.1.3
+  id: pkg:pypi/autotools-language-server@0.1.4
 
 bin:
   autotools-language-server: pypi:autotools-language-server
