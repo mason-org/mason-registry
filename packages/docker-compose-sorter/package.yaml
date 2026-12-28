@@ -1,0 +1,18 @@
+---
+name: docker-compose-sorter
+description: |
+  A vscode extension that sorts and formats Docker Compose YAML files with
+  consistent key ordering and improved readability
+homepage: https://github.com/SashaBusinaro/docker-compose-sorter
+licenses:
+  - MIT
+languages:
+  - Docker
+categories:
+  - Formatter
+
+source:
+  id: pkg:npm/docker-compose-sorter@1.2.1
+
+bin:
+  docker-compose-sorter: npm:docker-compose-sorter
