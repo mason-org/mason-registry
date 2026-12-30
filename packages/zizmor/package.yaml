@@ -10,7 +10,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/zizmor@1.33.1
+  id: pkg:pypi/zizmor@1.34.0
 
 bin:
   zizmor: pypi:zizmor
