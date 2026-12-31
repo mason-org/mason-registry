@@ -10,7 +10,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/systemdlint@1.4.0
+  id: pkg:pypi/systemdlint@1.5.0
 
 bin:
   systemdlint: pypi:systemdlint
