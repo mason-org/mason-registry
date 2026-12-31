@@ -10,7 +10,7 @@ categories:
   - Formatter
 
 source:
-  id: pkg:nuget/fantomas@8.1.6
+  id: pkg:nuget/fantomas@8.1.8
 
 bin:
   fantomas: nuget:fantomas
