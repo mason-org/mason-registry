@@ -16,7 +16,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:pypi/vulture@2.16
+  id: pkg:pypi/vulture@2.17
 
 bin:
   vulture: pypi:vulture
