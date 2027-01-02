@@ -11,7 +11,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:npm/textlint@16.2.5
+  id: pkg:npm/textlint@16.2.6
 
 bin:
   textlint: npm:textlint
