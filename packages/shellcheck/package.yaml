@@ -10,26 +10,49 @@ categories:
   - Linter
 
 source:
-  id: pkg:github/vscode-shellcheck/shellcheck-binaries@v0.11.0
+  id: pkg:github/koalaman/shellcheck@v0.12.0
   asset:
     - target: darwin_arm64
       file: shellcheck-{{version}}.darwin.aarch64.tar.gz
-      bin: shellcheck
+      bin: shellcheck-{{version}}/shellcheck
     - target: darwin_x64
       file: shellcheck-{{version}}.darwin.x86_64.tar.gz
-      bin: shellcheck
+      bin: shellcheck-{{version}}/shellcheck
     - target: linux_x64
       file: shellcheck-{{version}}.linux.x86_64.tar.gz
-      bin: shellcheck
+      bin: shellcheck-{{version}}/shellcheck
     - target: linux_arm64
       file: shellcheck-{{version}}.linux.aarch64.tar.gz
-      bin: shellcheck
-    - target: linux_arm
+      bin: shellcheck-{{version}}/shellcheck
+    - target: [linux_arm, linux_armv6l, linux_armv7l]
       file: shellcheck-{{version}}.linux.armv6hf.tar.gz
-      bin: shellcheck
+      bin: shellcheck-{{version}}/shellcheck
     - target: win_x64
-      file: shellcheck-{{version}}.windows.x86_64.tar.gz
+      file: shellcheck-{{version}}.zip
       bin: shellcheck.exe
+
+  version_overrides:
+    - constraint: semver:<=v0.10.0
+      id: pkg:github/koalaman/shellcheck@v0.10.0
+      asset:
+        - target: darwin_arm64
+          file: shellcheck-{{version}}.darwin.aarch64.tar.xz
+          bin: shellcheck-{{version}}/shellcheck
+        - target: darwin_x64
+          file: shellcheck-{{version}}.darwin.x86_64.tar.xz
+          bin: shellcheck-{{version}}/shellcheck
+        - target: linux_x64
+          file: shellcheck-{{version}}.linux.x86_64.tar.xz
+          bin: shellcheck-{{version}}/shellcheck
+        - target: linux_arm64
+          file: shellcheck-{{version}}.linux.aarch64.tar.xz
+          bin: shellcheck-{{version}}/shellcheck
+        - target: [linux_arm, linux_armv6l, linux_armv7l]
+          file: shellcheck-{{version}}.linux.armv6hf.tar.xz
+          bin: shellcheck-{{version}}/shellcheck
+        - target: win_x64
+          file: shellcheck-{{version}}.zip
+          bin: shellcheck.exe
 
 bin:
   shellcheck: "{{source.asset.bin}}"
