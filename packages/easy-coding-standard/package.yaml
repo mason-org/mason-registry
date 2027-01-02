@@ -11,7 +11,7 @@ categories:
   - Linter
 
 source:
-  id: pkg:composer/symplify/easy-coding-standard@13.3.28
+  id: pkg:composer/symplify/easy-coding-standard@13.4.2
 
 bin:
   ecs: composer:ecs

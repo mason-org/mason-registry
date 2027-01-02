@@ -10,7 +10,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:pypi/termux-language-server@0.1.18
+  id: pkg:pypi/termux-language-server@0.1.19
 
 bin:
   termux-language-server: pypi:termux-language-server
