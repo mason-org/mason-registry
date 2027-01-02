@@ -10,7 +10,7 @@ categories:
   - LSP
 
 source:
-  id: pkg:composer/vimeo/psalm@7.61.0
+  id: pkg:composer/vimeo/psalm@7.62.0
 
 bin:
   psalm: composer:psalm
