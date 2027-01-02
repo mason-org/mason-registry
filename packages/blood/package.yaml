@@ -1,0 +1,35 @@
+---
+name: blood
+description: |
+  Blood compiler toolchain, including the `blood lsp` language server for the
+  Blood programming language.
+homepage: https://github.com/anomalyco/blood
+licenses:
+  - MIT
+languages:
+  - Blood
+categories:
+  - Compiler
+  - LSP
+
+source:
+  id: pkg:github/anomalyco/blood@v0.0.25
+  asset:
+    - target: darwin_arm64
+      file: blood-{{version | strip_prefix "v"}}-macos-arm64.tar.gz:libexec/
+      bin: exec:libexec/blood
+    - target: linux_arm64_gnu
+      file: blood-{{version | strip_prefix "v"}}-linux-arm64.tar.gz:libexec/
+      bin: exec:libexec/blood
+    - target: linux_x64_gnu
+      file: blood-{{version | strip_prefix "v"}}-linux-x86_64.tar.gz:libexec/
+      bin: exec:libexec/blood
+    # Windows zip is published, but upstream's install.sh documents support
+    # only for macOS arm64 and Linux x86_64/arm64. Add win_x64 after verifying
+    # the zip layout.
+
+bin:
+  blood: "{{source.asset.bin}}"
+
+neovim:
+  lspconfig: blood
