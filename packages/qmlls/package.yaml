@@ -12,16 +12,16 @@ categories:
   - LSP
 
 source:
-  id: pkg:github/TheQtCompanyRnD/qmlls-workflow@0.7
+  id: pkg:github/TheQtCompanyRnD/qmlls-workflow@0.10
   asset:
     - target: [darwin_x64, darwin_arm64]
-      file: qmlls-macos-nightly-{{version}}.zip
+      file: qmlls-macos-{{version}}.zip
       bin: qmlls
     - target: linux_x64_gnu
-      file: qmlls-ubuntu-nightly-{{version}}.zip
+      file: qmlls-ubuntu-{{version}}.zip
       bin: qmlls
     - target: win_x64
-      file: qmlls-windows-nightly-{{version}}.zip
+      file: qmlls-windows-{{version}}.zip
       bin: qmlls.exe
 
 bin:
